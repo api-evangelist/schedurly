@@ -64,5 +64,135 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Schedurly is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://schedurly.com
+Schedurly provides a social media scheduling platform that enables AI agents to write, schedule, and publish posts across 22 channels, including Instagram, TikTok, YouTube, Facebook, LinkedIn, X, Threads, Pinterest, Bluesky, and Google Business Profile. It is designed for brands, agencies, and businesses that want to automate content creation and maintain a unified publishing calendar. Users can connect accounts, use a REST API, or integrate with tools like Zapier and n8n to manage multi‑platform posting.
+
+**Areas:** Social Media Scheduling · AI Agents · Marketing Automation · Multi-Platform Publishing · REST API · Integrations · Agency Tools
+
+## Schedurly on APIs.io
+
+Everything profiled for Schedurly is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/schedurly/](https://apis.io/providers/schedurly/)** — or go straight to one of the APIs or properties below.
+
+### APIs (5)
+
+- [Schedurly Account API](https://apis.io/apis/schedurly/schedurly-account-api/) — The plan and permissions behind your API key.
+- [Schedurly Channels API](https://apis.io/apis/schedurly/schedurly-channels-api/) — Connected social accounts, what each one supports, and their analytics.
+- [Schedurly Media API](https://apis.io/apis/schedurly/schedurly-media-api/) — Upload images and videos to your library and list what is there.
+- [Schedurly Posts API](https://apis.io/apis/schedurly/schedurly-posts-api/) — Drafts, scheduled posts and publishing results.
+- [Schedurly Webhooks API](https://apis.io/apis/schedurly/schedurly-webhooks-api/) — Get notified when a post publishes or fails.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Schedurly Agentic Access](https://apis.io/agentic-access/schedurly/schedurly-agentic-access/)
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [Result](https://apis.io/schemas/schedurly/schedurly-result/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Schedurly Context](https://apis.io/jsonld/schedurly/schedurly-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Schedurly API Rules](https://apis.io/rules/schedurly/schedurly-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Schedurly Authentication](https://apis.io/security/schedurly/schedurly-authentication/)
+- [Schedurly Domain Security](https://apis.io/security/schedurly/schedurly-domain-security/)
+- [Schedurly Vulnerability Disclosure](https://apis.io/security/schedurly/schedurly-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Schedurly Plans Pricing](https://apis.io/plans/schedurly/schedurly-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://schedurly.com)
+- [Documentation](https://schedurly.com/docs/api)
+- [Getting started](https://schedurly.com/docs/quickstart)
+- [API reference](https://schedurly.com/docs/changelog)
+- [Pricing](https://schedurly.com/pricing)
+- [Support](https://schedurly.com/app/support)
+- [Blog](https://schedurly.com/blog)
+- [Terms of service](https://schedurly.com/terms)
+- [Privacy policy](https://schedurly.com/privacy)
+- [GitHub](https://github.com/schedurly)
+
+## API Evangelist rating
+
+**Kin Score 59.6** — strong · rubric 0.30.0 · scored 2026-12-15
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 59.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 54.8 |
+| Access clarity | 59.1 |
+
+**Agent readiness 53.3** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/schedurly/](https://apis.io/providers/schedurly/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Schedurly: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/schedurly/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
